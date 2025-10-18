@@ -2,6 +2,7 @@
 using ASI.Basecode.Data.Interfaces;
 using ASI.Basecode.Data.Repositories;
 using ASI.Basecode.Services.Interfaces;
+using ASI.Basecode.Services.Manager;
 using ASI.Basecode.Services.Services;
 using ASI.Basecode.WebApp.Authentication;
 using Microsoft.AspNetCore.Http;
@@ -32,6 +33,8 @@ namespace ASI.Basecode.WebApp
             // Services
             this._services.TryAddSingleton<TokenValidationParametersFactory>();
             this._services.AddScoped<IUserService, UserService>();
+            this._services.AddScoped<RoomBookingService>();
+
 
 
             // Repositories
